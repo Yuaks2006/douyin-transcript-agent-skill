@@ -1,0 +1,23 @@
+{
+  "skill_name": "douyin-video-transcript",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我把这个抖音分享链接里的视频文案提取出来，并归档到 ./archives。",
+      "expected_output": "Runs the bundled CLI, creates a transcript archive, and reports transcript.md path plus any dependency warnings.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "我有一批抖音视频链接在 ./examples/links.txt，帮我批量转成 Markdown 文案素材库。",
+      "expected_output": "Uses --input with the links file, writes per-video archive folders, and preserves source URLs.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "这个本地视频 ./media/demo.mp4 是从抖音下的，链接是 https://www.douyin.com/video/7380000000000000000，帮我提取口播稿。",
+      "expected_output": "Uses --media with the local file, extracts audio if ffmpeg is available, then transcribes or reports missing ASR dependencies.",
+      "files": []
+    }
+  ]
+}
